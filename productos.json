@@ -1,0 +1,285 @@
+[
+  {
+    "id": 1,
+    "titulo": "Blanco 🤍",
+    "precio": 10000,
+    "imagen": "img/box-blanco.jpg",
+    "alt": "Box blanco con gancho para el pelo y productos",
+    "incluye": [
+      "Gancho de pelo",
+      "Polvo de hada",
+      "Gloss transparente",
+      "Lipstick",
+      "Serum para pestañas",
+      "Iluminador"
+    ],
+    "categoria": "boxes"
+  },
+  {
+    "id": 2,
+    "titulo": "Rosa 🩷",
+    "precio": 11000,
+    "imagen": "img/box-rosa.jpg",
+    "alt": "Box rosa con gancho para el pelo y productos",
+    "incluye": [
+      "Gancho de pelo",
+      "Gel para pestañas",
+      "Rimel waterproof",
+      "Iluminador",
+      "Manteca de cacao",
+      "Delineador"
+    ],
+    "categoria": "boxes"
+  },
+  {
+    "id": 3,
+    "titulo": "Rosa premium 💓",
+    "precio": 12000,
+    "imagen": "img/box-rosa-premium.jpg",
+    "alt": "Box rosa premium con gancho para el pelo y productos",
+    "incluye": [
+      "Delineador de labios",
+      "Gloss",
+      "Mascarilla",
+      "Gancho de pelo",
+      "Arqueador",
+      "Perfilador",
+      "Gel de cejas",
+      "Rimel waterproof",
+      "Lápiz de cejas",
+      "Rubor"
+    ],
+    "categoria": "boxes"
+  },
+  {
+    "id": 4,
+    "titulo": "Violeta 💜",
+    "precio": 13000,
+    "imagen": "img/box-violeta.jpg",
+    "alt": "Box violeta con gancho para el pelo y productos",
+    "incluye": [
+      "Manteca de cacao",
+      "Arqueador",
+      "Vincha de skin care",
+      "Lipstick",
+      "Gancho de pelo"
+    ],
+    "categoria": "boxes"
+  },
+  {
+    "id": 5,
+    "titulo": "Labios 💋",
+    "precio": 14000,
+    "imagen": "img/box-labios.jpg",
+    "alt": "Box de labios con gancho para el pelo y productos",
+    "incluye": [
+      "Gancho de pelo",
+      "2 delineadores de labios",
+      "Labial mate",
+      "Mascarilla de labios",
+      "Gloss",
+      "Gloss rosa"
+    ],
+    "categoria": "boxes"
+  },
+  {
+    "id": 6,
+    "titulo": "Aceite Labial Hidratante Fat Oil Lip Drip",
+    "precio": 4000,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/aceite-labial-hidratante-fat-oil-lip-drip.jpg",
+    "alt": "Aceite Labial Hidratante Fat Oil Lip Drip",
+    "incluye": []
+  },
+  {
+    "id": 7,
+    "titulo": "Aceite Labial Hidratante Lip Oil",
+    "precio": 3800,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/aceite-labial-hidratante-lip-oil.jpg",
+    "alt": "Aceite Labial Hidratante Lip Oil",
+    "incluye": []
+  },
+  {
+    "id": 8,
+    "titulo": "Bálsamo Labial Frutal Hidratante con Color",
+    "precio": 2900,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/balsamo-labial-frutal-hidratante-con-color.jpg",
+    "alt": "Bálsamo Labial Frutal Hidratante con Color",
+    "incluye": []
+  },
+  {
+    "id": 9,
+    "titulo": "Bálsamo Labial Hidratante en Barra Lip Balm",
+    "precio": 2500,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/balsamo-labial-hidratante-en-barra-lip-balm.jpg",
+    "alt": "Bálsamo Labial Hidratante en Barra Lip Balm",
+    "incluye": []
+  },
+  {
+    "id": 10,
+    "titulo": "Brillo Labial con Glitter y Tapa de Corazón",
+    "precio": 3200,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/brillo-labial-con-glitter-y-tapa-de-corazon.jpg",
+    "alt": "Brillo Labial con Glitter y Tapa de Corazón",
+    "incluye": []
+  },
+  {
+    "id": 11,
+    "titulo": "Brillo Labial en Pomo Lip Gloss Textura Ligera",
+    "precio": 3800,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/brillo-labial-en-pomo-lip-gloss-textura-ligera.jpg",
+    "alt": "Brillo Labial en Pomo Lip Gloss Textura Ligera",
+    "incluye": []
+  },
+  {
+    "id": 12,
+    "titulo": "Brillo Labial Jelly Gloss con Destellos",
+    "precio": 4900,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/brillo-labial-jelly-gloss-con-destellos.jpg",
+    "alt": "Brillo Labial Jelly Gloss con Destellos",
+    "incluye": []
+  },
+  {
+    "id": 13,
+    "titulo": "Brillo Labial Mágico Magic Lip Glaze",
+    "precio": 3800,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/brillo-labial-magico-magic-lip-glaze.jpg",
+    "alt": "Brillo Labial Mágico Magic Lip Glaze",
+    "incluye": []
+  },
+  {
+    "id": 14,
+    "titulo": "Brillo Labial Viral Glammour Lip Gloss",
+    "precio": 5500,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/brillo-labial-viral-glammour-lip-gloss.jpg",
+    "alt": "Brillo Labial Viral Glammour Lip Gloss",
+    "incluye": []
+  },
+  {
+    "id": 15,
+    "titulo": "Brillo Labial Voluminizador",
+    "precio": 3800,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/brillo-labial-voluminizador.jpg",
+    "alt": "Brillo Labial Voluminizador",
+    "incluye": []
+  },
+  {
+    "id": 16,
+    "titulo": "Brocha de Maquillaje para Ojos y Cejas",
+    "precio": 3500,
+    "categoria": "cejas",
+    "icono": "🪄",
+    "imagen": "img/productos/brocha-de-maquillaje-para-ojos-y-cejas.jpg",
+    "alt": "Brocha de Maquillaje para Ojos y Cejas",
+    "incluye": []
+  },
+  {
+    "id": 17,
+    "titulo": "Contorno Líquido con Aplicador de Esponja",
+    "precio": 4500,
+    "categoria": "rostro",
+    "icono": "🌸",
+    "imagen": "img/productos/contorno-liquido-con-aplicador-de-esponja.jpg",
+    "alt": "Contorno Líquido con Aplicador de Esponja",
+    "incluye": []
+  },
+  {
+    "id": 18,
+    "titulo": "Delineador de Labios Cremoso Soft Matte",
+    "precio": 3200,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/delineador-de-labios-cremoso-soft-matte.jpg",
+    "alt": "Delineador de Labios Cremoso Soft Matte",
+    "incluye": []
+  },
+  {
+    "id": 19,
+    "titulo": "Dúo Rubor e Iluminador Compacto con Llavero Coquette",
+    "precio": 4900,
+    "categoria": "rostro",
+    "icono": "🌸",
+    "imagen": "img/productos/duo-rubor-e-iluminador-compacto-con-llavero-coquette.jpg",
+    "alt": "Dúo Rubor e Iluminador Compacto con Llavero Coquette",
+    "incluye": []
+  },
+  {
+    "id": 20,
+    "titulo": "Iluminador Compacto en Polvo Efecto Perlado",
+    "precio": 3600,
+    "categoria": "rostro",
+    "icono": "🌸",
+    "imagen": "img/productos/iluminador-compacto-en-polvo-efecto-perlado.jpg",
+    "alt": "Iluminador Compacto en Polvo Efecto Perlado",
+    "incluye": []
+  },
+  {
+    "id": 21,
+    "titulo": "Iluminador en Barra Cremoso Shiny Highlighter",
+    "precio": 4900,
+    "categoria": "rostro",
+    "icono": "🌸",
+    "imagen": "img/productos/iluminador-en-barra-cremoso-shiny-highlighter.jpg",
+    "alt": "Iluminador en Barra Cremoso Shiny Highlighter",
+    "incluye": []
+  },
+  {
+    "id": 22,
+    "titulo": "Labial Bálsamo Hidratante en Barra",
+    "precio": 3800,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/labial-balsamo-hidratante-en-barra.jpg",
+    "alt": "Labial Bálsamo Hidratante en Barra",
+    "incluye": []
+  },
+  {
+    "id": 23,
+    "titulo": "Lápiz Delineador de Labios Cremoso Lip Liner",
+    "precio": 2600,
+    "categoria": "labios",
+    "icono": "💋",
+    "imagen": "img/productos/lapiz-delineador-de-labios-cremoso-lip-liner.jpg",
+    "alt": "Lápiz Delineador de Labios Cremoso Lip Liner",
+    "incluye": []
+  },
+  {
+    "id": 24,
+    "titulo": "Máscara de Pestañas Waterproof",
+    "precio": 4500,
+    "categoria": "ojos",
+    "icono": "👁️",
+    "imagen": "img/productos/mascara-de-pestanas-waterproof.jpg",
+    "alt": "Máscara de Pestañas Waterproof",
+    "incluye": []
+  },
+  {
+    "id": 25,
+    "titulo": "Mini Paleta de 4 Sombras Compactas",
+    "precio": 4800,
+    "categoria": "ojos",
+    "icono": "👁️",
+    "imagen": "img/productos/mini-paleta-de-4-sombras-compactas.jpg",
+    "alt": "Mini Paleta de 4 Sombras Compactas",
+    "incluye": []
+  }
+]

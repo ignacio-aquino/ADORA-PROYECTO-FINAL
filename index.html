@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adora | Box de maquillajes</title>
+    <meta name="description" content="Adora: boxes de maquillaje con productos básicos y funcionales. Elegí tu box, agregala al carrito y recibila en tu casa.">
+    <meta name="keywords" content="box de maquillaje, maquillaje, gloss, labial, regalos, Adora">
+    <meta name="author" content="Adora">
+    <meta name="theme-color" content="#630509">
+    <meta property="og:title" content="Adora | Box de maquillajes">
+    <meta property="og:description" content="Elegí tu box de maquillaje y armá tu pedido online.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/logo-completo.png">
+
+    <link rel="icon" type="image/jpeg" href="img/favicon.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap (offcanvas del carrito y utilidades) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="visually-hidden-focusable skip" href="#productos">Saltar al contenido</a>
+
+<header class="header">
+    <a href="#inicio" class="header__logo">
+        <img src="img/logo.png" alt="Adora, ir al inicio">
+    </a>
+
+    <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__lista">
+            <li><a href="#inicio">Inicio</a></li>
+            <li class="menu-productos">
+                <button type="button" class="menu-productos__btn" id="btn-productos" aria-expanded="false" aria-controls="mega-menu">Productos ▾</button>
+                <div class="mega" id="mega-menu">
+                    <ul class="mega__lista">
+                        <li><button type="button" data-categoria="todos" aria-pressed="true"><span class="mega__t">✨ Todos</span><span class="mega__d">Todo el catálogo</span></button></li>
+                        <li><button type="button" data-categoria="rostro" aria-pressed="false"><span class="mega__t">🌸 Rostro</span><span class="mega__d">Base, rubor, iluminador</span></button></li>
+                        <li><button type="button" data-categoria="ojos" aria-pressed="false"><span class="mega__t">👁️ Ojos</span><span class="mega__d">Delineador, rimel, sombras</span></button></li>
+                        <li><button type="button" data-categoria="labios" aria-pressed="false"><span class="mega__t">💋 Labios</span><span class="mega__d">Gloss, labiales, bálsamos</span></button></li>
+                        <li><button type="button" data-categoria="cejas" aria-pressed="false"><span class="mega__t">🪄 Cejas</span><span class="mega__d">Geles, lápices, perfiladores</span></button></li>
+                        <li><button type="button" data-categoria="boxes" aria-pressed="false"><span class="mega__t">🎁 Boxes</span><span class="mega__d">Nuestras cajas armadas</span></button></li>
+                    </ul>
+                </div>
+            </li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li>
+                <button type="button" class="carrito-btn" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito">
+                    🛍️ Carrito <span class="carrito-btn__contador" id="carrito-contador" aria-live="polite">0</span>
+                    <span class="visually-hidden">productos en el carrito</span>
+                </button>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- Inicio -->
+<section class="hero" id="inicio">
+    <h1 class="visually-hidden">Adora, box de maquillajes</h1>
+    <img class="hero__logo" src="img/logo-completo.png" alt="Adora, Box de maquillajes">
+    <p class="hero__texto">Tu caja de maquillaje personalizada llega cada mes: tonos que te favorecen, básicos funcionales y sin complicaciones.</p>
+    <a href="#productos" class="boton">Ver productos</a>
+</section>
+
+<!-- Productos (se cargan con fetch desde productos.json) -->
+<section class="productos" id="productos">
+    <h2>Nuestros productos</h2>
+    <p class="seccion__sub">"Elegí los productos que más vayan con vos, ya sea por separado o en nuestras boxes completas."</p>
+    <div class="filtros" role="group" aria-label="Filtrar productos por categoría">
+        <button type="button" data-categoria="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-categoria="rostro" aria-pressed="false">Rostro</button>
+        <button type="button" data-categoria="ojos" aria-pressed="false">Ojos</button>
+        <button type="button" data-categoria="labios" aria-pressed="false">Labios</button>
+        <button type="button" data-categoria="cejas" aria-pressed="false">Cejas</button>
+        <button type="button" data-categoria="boxes" aria-pressed="false">Boxes</button>
+    </div>
+    <p class="estado filtro-estado" id="filtro-estado" role="status"></p>
+    <div class="cards" id="lista-productos" aria-busy="true">
+        <p class="mensaje">Cargando productos...</p>
+    </div>
+</section>
+
+<!-- Reseñas -->
+<section class="resenas" id="resenas">
+    <h2>Reseñas de nuestros clientes</h2>
+    <div class="resenas__grid">
+        <blockquote class="reseña grande">
+            <p>Excelente relación calidad-precio.</p>
+            <footer>Camila ★★★★★</footer>
+        </blockquote>
+        <blockquote class="reseña">
+            <p>Todo llegó impecable, súper sellado y con una presentación de lujo.</p>
+            <footer>Lola ★★★★★</footer>
+        </blockquote>
+        <blockquote class="reseña">
+            <p>El labial dura horas intacto sin resecar los labios.</p>
+            <footer>Julieta ★★★★★</footer>
+        </blockquote>
+        <blockquote class="reseña">
+            <p>El rimel no se corre y los colores combinan perfecto entre sí.</p>
+            <footer>Lucía ★★★★★</footer>
+        </blockquote>
+        <blockquote class="reseña">
+            <p>El gloss no es nada pegajoso y deja un efecto de labios con más volumen.</p>
+            <footer>Carolina ★★★★★</footer>
+        </blockquote>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section class="contacto" id="contacto">
+    <div class="contacto__texto">
+        <h2>Escribinos</h2>
+        <p>¿Tenés alguna consulta sobre la box o querés encargar la tuya? Mandanos un mensaje y te contestamos enseguida.</p>
+    </div>
+
+    <form class="formulario" id="formulario" action="https://formspree.io/f/xppradvb" method="POST" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required aria-describedby="error-nombre">
+        <span class="error" id="error-nombre"></span>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" required aria-describedby="error-email">
+        <span class="error" id="error-email"></span>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos en qué te podemos ayudar" required aria-describedby="error-mensaje"></textarea>
+        <span class="error" id="error-mensaje"></span>
+
+        <button type="submit" class="boton">Enviar mensaje</button>
+        <p class="estado" id="estado-form" role="status"></p>
+    </form>
+</section>
+
+</main>
+
+<!-- Carrito -->
+<aside class="offcanvas offcanvas-end" tabindex="-1" id="carrito" aria-labelledby="carrito-titulo">
+    <div class="offcanvas-header">
+        <h2 id="carrito-titulo">Tu carrito</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+    </div>
+    <div class="offcanvas-body">
+        <p id="carrito-vacio">Tu carrito está vacío. ¡Sumá tu primera box!</p>
+        <ul id="carrito-lista"></ul>
+        <div id="carrito-pie" hidden>
+            <p class="total">Total: <strong id="carrito-total">$0</strong></p>
+            <button type="button" class="boton" id="btn-comprar">Finalizar compra</button>
+            <button type="button" class="boton boton--sec" id="btn-vaciar">Vaciar carrito</button>
+        </div>
+        <p class="estado" id="carrito-msg" role="status"></p>
+    </div>
+</aside>
+
+<div class="aviso" id="aviso" role="status"></div>
+
+<footer class="footer">
+    <img src="img/logo.png" alt="Adora" class="footer__logo">
+    <p>© 2026 Adora - Box de maquillaje</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
